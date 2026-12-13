@@ -1,0 +1,339 @@
+
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ homepage                                                          │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+.home-hero {
+  min-height: 810px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, #142017b3, #14201740 53%, transparent),
+    url("../images/casa-aurora-hero.png") center 55% / cover;
+}
+.hero-copy {
+  padding-top: 80px;
+}
+h1,
+h2 {
+  font-family: "Italiana", serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+.home-hero h1 {
+  margin-top: 22px;
+  font-size: clamp(66px, 7vw, 108px);
+  line-height: 0.95;
+}
+.home-hero .hero-copy > p:not(.eyebrow) {
+  max-width: 520px;
+  margin-top: 30px;
+  color: #ffffffd1;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ homepage end                                                      │
+ * ╰───────────────────────────────────────────────────────────────────╯
+
+
+*/
+.booking-float {
+  position: relative;
+  z-index: 3;
+  margin-top: -66px;
+}
+.booking-bar {
+  min-height: 132px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.7fr 1.1fr;
+  background: var(--cream);
+  box-shadow: 0 18px 50px #1c251b1f;
+}
+.booking-bar label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 25px 30px;
+  border-right: 1px solid var(--line);
+}
+.booking-bar label > span {
+  color: var(--moss);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+}
+.booking-bar label div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.booking-bar input,
+.booking-bar select {
+  min-width: 0;
+  width: 100%;
+  background: transparent;
+  font:
+    16px "Italiana",
+    serif;
+}
+.booking-bar > button,
+.solid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 18px 24px;
+  color: white;
+  background: var(--ink);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  transition: 0.2s;
+}
+.booking-bar > button:hover,
+.solid:hover {
+  background: var(--forest);
+}
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ booking end                                                       │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+.welcome {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11vw;
+  padding-block: 150px;
+}
+.welcome h2,
+.section-intro h2,
+.home-facilities h2 {
+  margin-top: 18px;
+  font-size: clamp(48px, 5vw, 74px);
+  line-height: 1.02;
+}
+
+.welcome > div:last-child > p {
+  max-width: 540px;
+  color: #666b63;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ welcome end                                                       │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+.featured {
+  padding-block: 120px 140px;
+  background: var(--cream);
+}
+.section-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.section-intro .line-link {
+  margin: 0;
+}
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ feature end                                                       │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+.offer {
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  color: white;
+  background: var(--forest);
+}
+.offer-image {
+  background: url("https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=1500&q=85")
+    center/cover;
+}
+.offer-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px clamp(45px, 7vw, 110px);
+}
+.offer-copy h2 {
+  margin-top: 20px;
+  font-size: clamp(54px, 5vw, 76px);
+  line-height: 1;
+}
+.offer-copy > p:not(.eyebrow) {
+  max-width: 430px;
+  margin-top: 28px;
+  color: #ffffffbd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.solid.light-solid {
+  width: max-content;
+  margin-top: 32px;
+  color: var(--ink);
+  background: white;
+}
+.solid.light-solid:hover {
+  background: var(--cream);
+}
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ offer end                                                         │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+.home-facilities {
+  padding-block: 140px;
+}
+.home-facilities > div {
+  max-width: 600px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+.home-facilities span {
+  color: #666b63;
+  font-size: 11px;
+}
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ .home-facilities end                                              │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+/*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ home page end                                                   │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+@media (max-width: 900px) {
+  .home-hero {
+    min-height: 720px;
+  }
+  .booking-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .booking-bar > button {
+    min-height: 85px;
+  }
+  .welcome {
+    gap: 8vw;
+  }
+  .room-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .room-grid .room-card:last-child {
+    display: none;
+  }
+  .room-photo,
+  .room-list .room-photo {
+    height: 500px;
+  }
+  .offer {
+    grid-template-columns: 1fr;
+  }
+  .offer-image {
+    min-height: 560px;
+  }
+}
+
+@media (max-width: 650px) {
+  .shell,
+  .nav-wrap {
+    width: calc(100% - 32px);
+  }
+  /*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ navbar end                                                        │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+  .home-hero {
+    min-height: 650px;
+    background-position: 60% center;
+  }
+  .hero-copy {
+    padding-top: 70px;
+  }
+  .home-hero h1 {
+    font-size: 57px;
+  }
+  .booking-float {
+    width: 100%;
+    margin-top: 0;
+  }
+  .booking-bar {
+    grid-template-columns: 1fr;
+  }
+  .booking-bar label {
+    min-height: 100px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-block: 90px;
+  }
+  .featured {
+    padding-block: 85px;
+  }
+  .section-intro {
+    align-items: flex-start;
+    gap: 25px;
+    flex-direction: column;
+  }
+  .section-intro .line-link {
+    margin-top: 0;
+  }
+  .room-grid,
+  .room-list {
+    grid-template-columns: 1fr;
+  }
+  .room-grid .room-card:last-child {
+    display: block;
+  }
+  .room-photo,
+  .room-list .room-photo {
+    height: 115vw;
+  }
+  .offer-image {
+    min-height: 430px;
+  }
+  .offer-copy {
+    padding: 75px 24px;
+  }
+  .home-facilities {
+    padding-block: 90px;
+  }
+  .home-facilities > div {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 500px) {
+  .booking-bar,
+  .welcome,
+  .room-grid {
+    grid-template-columns: 1fr;
+  }
+}
