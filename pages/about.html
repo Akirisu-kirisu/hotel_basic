@@ -1,229 +1,220 @@
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Casa Aurora — a secluded Mediterranean hotel in Mallorca."
-    />
-    <meta name="theme-color" content="#20251f" />
-    <link rel="stylesheet" href="../global.css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <title>Hotel Management</title>
-    <style>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Casa Aurora — a secluded Mediterranean hotel in Mallorca." />
+  <meta name="theme-color" content="#20251f" />
+  <link rel="stylesheet" href="../global.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Hotel Management</title>
+  <style>
+    .about-story {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 8vw;
+      align-items: center;
+      padding-block: 110px 140px;
+    }
+
+    .about-story img {
+      width: 100%;
+      height: 650px;
+      object-fit: cover;
+    }
+
+    .about-story h2,
+    .contact-section h2 {
+      margin-top: 20px;
+      font-size: 60px;
+      line-height: 1.02;
+    }
+
+    .about-story div>p:not(.eyebrow) {
+      margin-top: 28px;
+      color: #6b7067;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .contact-section {
+      padding-block: 120px;
+      background: var(--cream);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12vw;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 23px;
+      margin-top: 45px;
+    }
+
+    .contact-details span,
+    .contact-details a {
+      display: flex;
+      gap: 14px;
+      color: #5f645c;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    .contact-section form {
+      padding: 45px;
+      background: var(--paper);
+    }
+
+    .contact-section form h3 {
+      margin-bottom: 35px;
+      font:
+        28px "Italiana",
+        serif;
+    }
+
+    .contact-section form label {
+      margin-top: 23px;
+    }
+
+    .contact-section form .solid {
+      margin-top: 30px;
+    }
+
+    @media (max-width: 640px) {
       .about-story {
-        display: grid;
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 8vw;
-        align-items: center;
-        padding-block: 110px 140px;
-      }
-      .about-story img {
-        width: 100%;
-        height: 650px;
-        object-fit: cover;
-      }
-      .about-story h2,
-      .contact-section h2 {
-        margin-top: 20px;
-        font-size: 60px;
-        line-height: 1.02;
-      }
-      .about-story div > p:not(.eyebrow) {
-        margin-top: 28px;
-        color: #6b7067;
-        font-size: 14px;
-        line-height: 1.9;
-      }
-      .contact-section {
-        padding-block: 120px;
-        background: var(--cream);
-      }
-      .contact-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 12vw;
-      }
-      .contact-details {
-        display: grid;
-        gap: 23px;
-        margin-top: 45px;
-      }
-      .contact-details span,
-      .contact-details a {
-        display: flex;
-        gap: 14px;
-        color: #5f645c;
-        font-size: 11px;
-        line-height: 1.7;
-      }
-      .contact-section form {
-        padding: 45px;
-        background: var(--paper);
-      }
-      .contact-section form h3 {
-        margin-bottom: 35px;
-        font:
-          28px "Italiana",
-          serif;
-      }
-      .contact-section form label {
-        margin-top: 23px;
-      }
-      .contact-section form .solid {
-        margin-top: 30px;
+        grid-template-columns: 1fr;
+        padding-block: 70px 90px;
       }
 
-      @media (max-width: 640px) {
-        .about-story {
-          grid-template-columns: 1fr;
-          padding-block: 70px 90px;
-        }
-        .about-story img {
-          height: 115vw;
-        }
-        .contact-grid {
-          grid-template-columns: 1fr;
-        }
+      .about-story img {
+        height: 115vw;
       }
-    </style>
-  </head>
-  <body>
-    <div id="root">
-      <main>
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root">
+    <main>
+      <header class="site-header">
         <header class="site-header">
           <div class="nav-wrap">
-            <button aria-label="Casa Aurora home">
+            <a href="../index.html" aria-label="Casa Aurora home">
               <span class="brand">CASA <b>AURORA</b></span>
-            </button>
-            <nav class="" aria-label="Main navigation">
-              <a class="" href="../index.html">Home</a><a class="">Rooms</a
-              ><a href="./facilities.html" class="">Facilities</a>
-              <a class="" href="./rates.html">Rates</a>
-              <a class="active" href="./about.html">About &amp; contact</a>
-            </nav>
-            <a href="./reserve.html" class="book-button">Reserve a room</a
-            ><button
-              class="menu"
-              aria-label="Toggle navigation"
-              aria-expanded="false"
-            >
-              <span></span><span></span>
-            </button>
+              </button>
+              <nav class="" aria-label="Main navigation">
+                <a class="" href="../index.html">Home</a>
+                <a class="" href="./rooms.html">Rooms </a>
+                <a href="./facilities.html" class="">Facilities</a>
+                <a class="active" href="./rates.html">Rates</a>
+                <a class="" href="./about.html">About &amp; contact</a>
+              </nav>
+              <a href="./reserve.html" class="book-button">Reserve a room</a>
+              <button class="menu" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span>
+              </button>
           </div>
         </header>
+      </header>
 
-        <section class="page-head">
-          <div class="shell">
-            <p class="eyebrow">About Casa Aurora</p>
-            <h1>Rooted in the island.</h1>
-            <p>
-              A family-run retreat created from an old Mallorcan finca, with a
-              belief that the best hospitality feels natural.
-            </p>
-          </div>
-        </section>
-        <section class="about-story shell">
-          <img
-            alt="Casa Aurora at sunset"
-            src="../images/casa-aurora-hero.png"
-          />
+      <section class="page-head">
+        <div class="shell">
+          <p class="eyebrow">About Casa Aurora</p>
+          <h1>Rooted in the island.</h1>
+          <p>
+            A family-run retreat created from an old Mallorcan finca, with a
+            belief that the best hospitality feels natural.
+          </p>
+        </div>
+      </section>
+      <section class="about-story shell">
+        <img alt="Casa Aurora at sunset" src="../images/casa-aurora-hero.png" />
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2>Old soul,<br />new chapter.</h2>
+          <p>
+            Casa Aurora began with a century-old stone house and a simple
+            ambition: to create the kind of place we always hoped to find
+            while travelling. Intimate, generous and deeply connected to its
+            surroundings.
+          </p>
+          <p>
+            Today, our small team welcomes guests from around the world while
+            working closely with local growers, makers and guides.
+          </p>
+        </div>
+      </section>
+      <section class="contact-section">
+        <div class="shell contact-grid">
           <div>
-            <p class="eyebrow">Our story</p>
-            <h2>Old soul,<br />new chapter.</h2>
-            <p>
-              Casa Aurora began with a century-old stone house and a simple
-              ambition: to create the kind of place we always hoped to find
-              while travelling. Intimate, generous and deeply connected to its
-              surroundings.
-            </p>
-            <p>
-              Today, our small team welcomes guests from around the world while
-              working closely with local growers, makers and guides.
-            </p>
-          </div>
-        </section>
-        <section class="contact-section">
-          <div class="shell contact-grid">
-            <div>
-              <p class="eyebrow">Find us</p>
-              <h2>Come say hello.</h2>
-              <div class="contact-details">
-                <span
-                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"
-                    ></path>
-                    <circle cx="12" cy="10" r="2.5"></circle></svg
-                  >Serra de Tramuntana<br />07179 Deià, Mallorca, Spain</span
-                ><a href="mailto:hello@casa-aurora.com"
-                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="14" rx="1"></rect>
-                    <path d="m3 7 9 6 9-6"></path></svg
-                  >hello@casa-aurora.com</a
-                ><a href="tel:+34971000000"
-                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      d="M6.6 3h3l1.5 4-2 1.5a15 15 0 0 0 6.4 6.4l1.5-2 4 1.5v3c0 2-1.6 3.6-3.6 3.6A14.4 14.4 0 0 1 3 6.6C3 4.6 4.6 3 6.6 3Z"
-                    ></path></svg
-                  >+34 971 000 000</a
-                ><span>Reception open daily<br />07:00 – 23:00</span>
-              </div>
+            <p class="eyebrow">Find us</p>
+            <h2>Come say hello.</h2>
+            <div class="contact-details">
+              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>Serra de Tramuntana<br />07179 Deià, Mallorca, Spain</span><a
+                href="mailto:hello@casa-aurora.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="1"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>hello@casa-aurora.com</a><a href="tel:+34971000000"><svg class="icon" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path
+                    d="M6.6 3h3l1.5 4-2 1.5a15 15 0 0 0 6.4 6.4l1.5-2 4 1.5v3c0 2-1.6 3.6-3.6 3.6A14.4 14.4 0 0 1 3 6.6C3 4.6 4.6 3 6.6 3Z">
+                  </path>
+                </svg>+34 971 000 000</a><span>Reception open daily<br />07:00 – 23:00</span>
             </div>
-            <form>
-              <h3>Send an inquiry</h3>
-              <label>Your name<input required="" /></label
-              ><label>Email address<input required="" type="email" /></label
-              ><label
-                >How can we help?<textarea
-                  rows="5"
-                  required=""
-                ></textarea></label
-              ><button class="solid" type="submit">
-                Send message
+          </div>
+          <form>
+            <h3>Send an inquiry</h3>
+            <label>Your name<input required="" /></label><label>Email address<input required=""
+                type="email" /></label><label>How can we help?<textarea rows="5" required=""></textarea></label><button
+              class="solid" type="submit">
+              Send message
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M14 7l5 5-5 5"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+      <footer>
+        <div class="shell footer-grid">
+          <div>
+            <span class="brand">CASA <b>AURORA</b></span>
+            <p>A quiet hotel in Mallorca’s<br />Serra de Tramuntana.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <button>Rooms</button><button>Facilities</button><button>Rates</button>
+          </div>
+          <div>
+            <h4>Visit</h4>
+            <p>07179 Deià<br />Mallorca, Spain<br /><br />+34 971 000 000</p>
+          </div>
+          <div>
+            <h4>Stay in the know</h4>
+            <p>Seasonal notes and special stays.</p>
+            <label><input placeholder="Email address" type="email" /><button aria-label="Subscribe">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M5 12h14M14 7l5 5-5 5"></path>
-                </svg>
-              </button>
-            </form>
+                </svg></button></label>
           </div>
-        </section>
-        <footer>
-          <div class="shell footer-grid">
-            <div>
-              <span class="brand">CASA <b>AURORA</b></span>
-              <p>A quiet hotel in Mallorca’s<br />Serra de Tramuntana.</p>
-            </div>
-            <div>
-              <h4>Explore</h4>
-              <button>Rooms</button><button>Facilities</button
-              ><button>Rates</button>
-            </div>
-            <div>
-              <h4>Visit</h4>
-              <p>07179 Deià<br />Mallorca, Spain<br /><br />+34 971 000 000</p>
-            </div>
-            <div>
-              <h4>Stay in the know</h4>
-              <p>Seasonal notes and special stays.</p>
-              <label
-                ><input placeholder="Email address" type="email" /><button
-                  aria-label="Subscribe"
-                >
-                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 12h14M14 7l5 5-5 5"></path>
-                  </svg></button
-              ></label>
-            </div>
-            <small
-              >© 2025 Casa Aurora &nbsp; · &nbsp; Privacy &nbsp; · &nbsp;
-              Terms</small
-            >
-          </div>
-        </footer>
-      </main>
-    </div>
-    <script src="../index.js"></script>
-  </body>
+          <small>© 2025 Casa Aurora &nbsp; · &nbsp; Privacy &nbsp; · &nbsp;
+            Terms</small>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script src="../index.js"></script>
+</body>
+
 </html>
