@@ -1,3 +1,4 @@
+
 const nav = document.querySelector('nav[aria-label="Main navigation"]');
 const menuButton = document.querySelector(".menu");
 

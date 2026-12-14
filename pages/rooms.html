@@ -8,10 +8,33 @@
       content="Casa Aurora — a secluded Mediterranean hotel in Mallorca."
     />
     <meta name="theme-color" content="#20251f" />
-    <link rel="stylesheet" href="global.css" />
-    <link rel="stylesheet" href="../assets/css/rooms.css">
+    <link rel="stylesheet" href="../global.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Hotel Management</title>
+
+    <style>
+      /*
+ * ╭───────────────────────────────────────────────────────────────────╮
+ * │ .page-head end                                                    │
+ * ╰───────────────────────────────────────────────────────────────────╯
+*/
+
+      .filter-row {
+        display: flex;
+        gap: 32px;
+        padding-block: 35px;
+        border-bottom: 1px solid var(--line);
+      }
+      .filter-row button {
+        color: #7c8078;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+      }
+      .filter-row button.active {
+        color: var(--ink);
+        font-weight: 600;
+      }
+    </style>
   </head>
   <body>
     <div id="root">
@@ -22,9 +45,11 @@
               <span class="brand">CASA <b>AURORA</b></span>
             </button>
             <nav class="" aria-label="Main navigation">
-              <a class="" href="./index.html">Home</a><a class="active">Rooms</a
-              ><a class="">Facilities</a><a class="">Rates</a
-              ><a class="">About &amp; contact</a>
+              <a class="" href="../index.html">Home</a>
+              <a class="active">Rooms</a>
+              <a href="./facilities.html" class="">Facilities </a>
+              <a class="" href="./rates.html">Rates</a>
+              <a class="" href="./about.html">About &amp; contact</a>
             </nav>
             <button class="book-button">Reserve a room</button
             ><button
@@ -273,5 +298,6 @@
         </footer>
       </main>
     </div>
+    <script src="../index.js"></script>
   </body>
 </html>

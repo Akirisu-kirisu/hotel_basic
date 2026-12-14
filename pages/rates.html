@@ -1,0 +1,244 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Casa Aurora — a secluded Mediterranean hotel in Mallorca."
+    />
+    <meta name="theme-color" content="#20251f" />
+    <link rel="stylesheet" href="../global.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Hotel Management</title>
+    <style>
+      .rate-table {
+        padding-top: 90px;
+      }
+      .rate-head,
+      .rate-row {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 0.7fr;
+        align-items: center;
+        gap: 20px;
+        padding: 18px 25px;
+      }
+      .rate-head {
+        color: var(--moss);
+        background: var(--cream);
+        font-size: 9px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .rate-row {
+        min-height: 120px;
+        border-bottom: 1px solid var(--line);
+      }
+      .rate-row h3 {
+        font:
+          24px "Italiana",
+          serif;
+      }
+      .rate-row p {
+        margin-top: 7px;
+        color: #74786f;
+        font-size: 9px;
+      }
+      .rate-row > span {
+        font:
+          22px "Italiana",
+          serif;
+      }
+      .rate-row > button {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 10px;
+      }
+      .rate-row .icon {
+        width: 15px;
+      }
+      .rate-notes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding-block: 65px 130px;
+      }
+      .rate-notes div {
+        padding: 26px;
+        border: 1px solid var(--line);
+      }
+      .rate-notes h3 {
+        font:
+          20px "Italiana",
+          serif;
+      }
+      .rate-notes p {
+        margin-top: 8px;
+        color: #74786f;
+        font-size: 10px;
+        line-height: 1.6;
+      }
+      @media (max-width: 640px) {
+        .rate-table {
+          width: 100%;
+          padding-top: 40px;
+          overflow: auto;
+        }
+        .rate-head,
+        .rate-row {
+          min-width: 700px;
+        }
+        .rate-notes {
+          grid-template-columns: 1fr;
+          padding-block: 50px 90px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main>
+        <header class="site-header">
+          <div class="nav-wrap">
+            <button aria-label="Casa Aurora home">
+              <span class="brand">CASA <b>AURORA</b></span>
+            </button>
+            <nav class="" aria-label="Main navigation">
+              <a class="" href="../index.html">Home</a><a class="">Rooms</a
+              ><a href="./facilities.html" class="">Facilities</a>
+              <a class="active" href="./rates.html">Rates</a>
+              <a class="" href="./about.html">About &amp; contact</a>
+            </nav>
+            <button class="book-button">Reserve a room</button
+            ><button
+              class="menu"
+              aria-label="Toggle navigation"
+              aria-expanded="false"
+            >
+              <span></span><span></span>
+            </button>
+          </div>
+        </header>
+        <section class="page-head">
+          <div class="shell">
+            <p class="eyebrow">Room rates</p>
+            <h1>Clear rates. No surprises.</h1>
+            <p>
+              All rates include daily breakfast, hotel facilities, Wi-Fi and
+              local taxes. Prices shown are per room, per night.
+            </p>
+          </div>
+        </section>
+
+        <section class="shell rate-table">
+          <div class="rate-head">
+            <span>Accommodation</span><span>Low season</span
+            ><span>High season</span><span></span>
+          </div>
+          <div class="rate-row">
+            <div>
+              <h3>Garden Room</h3>
+              <p>2 guests · 1 king bed · 34 m²</p>
+            </div>
+            <span>€280</span><span>€378</span
+            ><button>
+              Details
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M14 7l5 5-5 5"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="rate-row">
+            <div>
+              <h3>Horizon Suite</h3>
+              <p>2 guests · 1 king bed · 52 m²</p>
+            </div>
+            <span>€440</span><span>€594</span
+            ><button>
+              Details
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M14 7l5 5-5 5"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="rate-row">
+            <div>
+              <h3>Aurora Villa</h3>
+              <p>4 guests · 2 king beds · 92 m²</p>
+            </div>
+            <span>€760</span><span>€1026</span
+            ><button>
+              Details
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M14 7l5 5-5 5"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="rate-row">
+            <div>
+              <h3>Courtyard Room</h3>
+              <p>2 guests · 1 queen bed · 29 m²</p>
+            </div>
+            <span>€240</span><span>€324</span
+            ><button>
+              Details
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M14 7l5 5-5 5"></path>
+              </svg>
+            </button>
+          </div>
+        </section>
+        <section class="rate-notes shell">
+          <div>
+            <h3>Low season</h3>
+            <p>November – March, excluding holidays</p>
+          </div>
+          <div>
+            <h3>High season</h3>
+            <p>April – October and public holidays</p>
+          </div>
+          <div>
+            <h3>Flexible cancellation</h3>
+            <p>Cancel up to 7 days before arrival without charge.</p>
+          </div>
+        </section>
+        <footer>
+          <div class="shell footer-grid">
+            <div>
+              <span class="brand">CASA <b>AURORA</b></span>
+              <p>A quiet hotel in Mallorca’s<br />Serra de Tramuntana.</p>
+            </div>
+            <div>
+              <h4>Explore</h4>
+              <button>Rooms</button><button>Facilities</button
+              ><button>Rates</button>
+            </div>
+            <div>
+              <h4>Visit</h4>
+              <p>07179 Deià<br />Mallorca, Spain<br /><br />+34 971 000 000</p>
+            </div>
+            <div>
+              <h4>Stay in the know</h4>
+              <p>Seasonal notes and special stays.</p>
+              <label
+                ><input placeholder="Email address" type="email" /><button
+                  aria-label="Subscribe"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M14 7l5 5-5 5"></path>
+                  </svg></button
+              ></label>
+            </div>
+            <small
+              >© 2025 Casa Aurora &nbsp; · &nbsp; Privacy &nbsp; · &nbsp;
+              Terms</small
+            >
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="../index.js"></script>
+  </body>
+</html>
